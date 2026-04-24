@@ -1,0 +1,24 @@
+# Secrets — never commit
+config/secrets.yaml
+
+# Runtime state
+config/.storage/
+config/.cache/
+config/.cloud/
+config/deps/
+config/tts/
+
+# Database
+config/home-assistant_v2.db
+config/home-assistant_v2.db-shm
+config/home-assistant_v2.db-wal
+
+# Logs
+config/home-assistant.log
+config/home-assistant.log.1
+config/home-assistant.log.fault
+
+# HA internal
+config/.ha_run.lock
+config/.HA_VERSION
+config/__pycache__/
